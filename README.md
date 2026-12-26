@@ -7,7 +7,7 @@ This component implements the analytical definition and computational modeling o
 The script renders a high-precision, annotated 2D plot tracking the pulse timeline:
 * **Pulse Evolution Curve:** A continuous tracking of the underdamped electric field $E(t) = E_0 \cdot e^{-\alpha t} \cdot \sin(\omega_d t)$ scaled in units of $10^{11}\text{ V/m}$ across an analytical window of $0$ to $1.0\ \mu\text{s}$.
 * **Attenuation Envelope:** A dashed reference line mapping the upper exponential decay $E_0 e^{-\alpha t}$ of the pulse amplitude.
-* **Critical Transient Milestones:** Integrated visual landmarks mapping the absolute initial peak condition ($t_{\text{peak}} = 21.73\text{ ns}$ at $E_{\text{peak}} = 5.0 \times 10^{11}\text{ V/m}$) and the subsequent kinetic impact threshold of Tungsten ions at $t = 383\text{ ns}$.
+* **Critical Transient Milestones:** Integrated visual landmarks mapping the absolute initial peak condition ($t_{\text{peak}} = 21.73\text{ ns}$ at $E_{\text{peak}} = 5.0 \times 10^{11}\text{ V/m}$) and the subsequent kinetic impact threshold of Tungsten ions at $t = 383\text{ ns}$.ññññ
 
 ## 🛠️ Technical Details & Specifications
 
